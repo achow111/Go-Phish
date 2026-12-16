@@ -28,3 +28,7 @@ build/
 __pycache__/
 migrations/
 __pycache__/
+
+# Local environment files
+.env
+.env.local
